@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>How One More Tab works</title>
+    <meta
+      name="description"
+      content="The rules of the loop: one card at a time, what rarity means, how the streak works, and what this site does not collect."
+    />
+    <meta name="theme-color" content="#f4f1e8" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312110f'/%3E%3Crect x='7' y='7' width='18' height='18' rx='4' fill='%23c9ff3b'/%3E%3C/svg%3E"
+    />
+    <script type="module" src="./src/main.ts"></script>
+  </head>
+  <body data-page="about">
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <a class="brand" href="./index.html"><span class="brand__dot"></span>One More Tab</a>
+        <div class="counters">
+          <span class="chip chip--lime">Tabs today <b id="count-tabs">0</b></span>
+          <span class="chip"><b id="count-streak">0</b>&nbsp;day streak</span>
+          <span class="chip chip--ghost">Shelf <b id="count-shelf">0</b>/<span id="count-total">50</span></span>
+          <button class="chip" type="button" id="sound-toggle" aria-pressed="false">Sound off</button>
+        </div>
+      </div>
+      <nav class="wrap nav" aria-label="Sections">
+        <a href="./index.html">Loop</a>
+        <a href="./categories.html">Categories</a>
+        <a href="./browse.html">Browse</a>
+        <a href="./today.html">Today</a>
+        <a href="./shelf.html">Shelf</a>
+        <a href="./about.html" aria-current="page">About</a>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <p class="eyebrow">The rules</p>
+      <h1 class="page-title">How this works</h1>
+      <p class="lede">
+        Nearly two thousand finds, one card at a time. The point is not to browse a list — it is to stop
+        deciding and start doing something for five minutes.
+      </p>
+
+      <div class="prose">
+        <h2>One card, then one more</h2>
+        <p>
+          You pick a time budget and get a single find: a name, a sentence on why it is worth your time, and
+          two actions. <strong>Next</strong> gives you another card instantly — the next five are already in
+          memory, so nothing spins. <strong>Open it</strong> sends you off in a new tab and stamps the find
+          on your shelf.
+        </p>
+        <p>
+          The next card is usually a neighbour of the last one — same mood, shared tag — so a session turns
+          into a chain rather than a shuffle. That is the "go one deeper" line under the card.
+        </p>
+
+        <h2>What the rarities mean</h2>
+        <p>
+          Rarity is a description of the find, not a loot box. <strong>Common</strong> is well known and
+          reliably good. <strong>Uncommon</strong> is a little sideways. <strong>Rare</strong> is something
+          most people have never seen. <strong>1 of 100</strong> is the strange end of the internet — the
+          ones you tell someone about. Rarer finds turn up less often, which is the only weighting involved.
+        </p>
+
+        <h2>The counter, the streak, the shelf</h2>
+        <p>
+          Three small numbers, all local. "Tabs today" counts finds you actually opened. The streak counts
+          consecutive days where you opened at least one. The shelf is every find you have ever opened,
+          permanently stamped, with a completion percentage per mood.
+        </p>
+        <p>
+          At five minutes a quiet line appears asking whether you want one more. There is no lock, no timer
+          and no nagging: <strong>Done</strong> is right next to <strong>One more</strong>.
+        </p>
+
+        <h2>What this site does not do</h2>
+        <ul>
+          <li>No account, no email, no password.</li>
+          <li>No analytics, no tracking pixels, no third-party scripts.</li>
+          <li>No ads, no affiliate links, no sponsored placements.</li>
+          <li>No fonts or libraries fetched from a CDN — everything is served from this folder.</li>
+        </ul>
+        <p>
+          Your shelf, streak and settings are stored in this browser's <code>localStorage</code> under the
+          key <code>omt.v1</code>. Clear site data and they are gone. There is nothing to delete on a server
+          because there is no server.
+        </p>
+
+        <h2>Why it is a plain static site</h2>
+        <p>
+          The whole thing is HTML, one stylesheet, one script and a JSON file. It can be uploaded to any
+          shared host over FTP, dropped in a subfolder, or opened from a USB stick. No PHP, no Node, no
+          database, no configuration. That also means it is fast and cheap to run: the heaviest request is
+          this list of finds.
+        </p>
+
+        <h2>Where the catalogue comes from</h2>
+        <p>
+          The list of finds is imported from <a href="https://www.bored.com/categories/" rel="noopener noreferrer">Bored.com</a>'s
+          public category pages: names, outbound links and categories. The one-sentence summary on each
+          imported find is quoted from their listing and labelled as such. The time costs, rarities,
+          categories' descriptions and this site's structure are ours.
+        </p>
+
+        <h2>Dead links</h2>
+        <p>
+          The internet rots. If a find no longer works, <a href="./report.html">report it</a> and it gets
+          replaced. That offer is the only reason this list stays worth opening.
+        </p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <span>© 2026 One More Tab</span>
+        <a href="./browse.html">Browse all 50</a>
+        <a href="./report.html">Report a dead link</a>
+        <a href="./index.html">Back to the loop</a>
+        <span>Static site · nothing tracked</span>
+      </div>
+    </footer>
+  </body>
+</html>

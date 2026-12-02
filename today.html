@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Today's find — One More Tab</title>
+    <meta name="description" content="One find a day, identical for everyone. Open it to keep your streak alive." />
+    <meta name="theme-color" content="#f4f1e8" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312110f'/%3E%3Crect x='7' y='7' width='18' height='18' rx='4' fill='%23c9ff3b'/%3E%3C/svg%3E"
+    />
+    <script type="module" src="./src/main.ts"></script>
+  </head>
+  <body data-page="today">
+    <header class="topbar">
+      <div class="wrap topbar__inner">
+        <a class="brand" href="./index.html"><span class="brand__dot"></span>One More Tab</a>
+        <div class="counters">
+          <span class="chip chip--lime">Tabs today <b id="count-tabs">0</b></span>
+          <span class="chip"><b id="count-streak">0</b>&nbsp;day streak</span>
+          <span class="chip chip--ghost">Shelf <b id="count-shelf">0</b>/<span id="count-total">50</span></span>
+          <button class="chip" type="button" id="sound-toggle" aria-pressed="false">Sound off</button>
+        </div>
+      </div>
+      <nav class="wrap nav" aria-label="Sections">
+        <a href="./index.html">Loop</a>
+        <a href="./categories.html">Categories</a>
+        <a href="./browse.html">Browse</a>
+        <a href="./today.html" aria-current="page">Today</a>
+        <a href="./shelf.html">Shelf</a>
+        <a href="./about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <p class="eyebrow">One find · the same for everyone · resets at midnight</p>
+      <h1 class="page-title">Today's find</h1>
+      <p class="lede">
+        The same card for every visitor, every day. Opening it counts towards your streak — and no, the
+        streak is not tracked anywhere except your own browser.
+      </p>
+
+      <div class="stage" id="stage"></div>
+
+      <div class="filters">
+        <button class="pill" id="share" type="button">
+          Copy the link <span>send it to someone bored</span>
+        </button>
+        <a class="pill" href="./index.html">Back to the loop <span>one card at a time</span></a>
+      </div>
+
+      <section class="section">
+        <h2>Your streak</h2>
+        <p class="lede" id="streak-line">—</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__inner">
+        <span>© 2026 One More Tab</span>
+        <a href="./about.html">How it works</a>
+        <a href="./report.html">Report a dead link</a>
+        <a href="./shelf.html">My shelf</a>
+        <span>Static site · nothing tracked</span>
+      </div>
+    </footer>
+  </body>
+</html>

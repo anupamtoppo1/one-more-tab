@@ -1,0 +1,1002 @@
+[
+  {
+    "slug": "pointer-pointer",
+    "title": "Pointer Pointer",
+    "url": "https://pointerpointer.com/",
+    "rarity": "uncommon",
+    "time": 30,
+    "moods": ["procrastinate", "work"],
+    "tags": ["absurd", "one-trick", "photos"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Put your cursor anywhere and a stranger will point at it. That is the entire website.",
+    "what": "A single joke, executed with perfect confidence. Move your mouse, stop, and the page loads a photograph of a real person pointing at wherever your cursor happens to be.",
+    "how": "Move the cursor somewhere, hold still for a second, and the photo swaps in. Every stop is a new one from a library of hundreds of deliberately mundane holiday photos.",
+    "why": "It is the cleanest possible example of a one-idea site, and it works because it costs you literally nothing to try. The friendliest prank on the internet.",
+    "tips": ["Try the far corners", "Show it to someone who has never seen it and say nothing"],
+    "faq": [
+      ["Do I need to click?", "No. Moving and stopping is the whole interaction."],
+      ["Is it safe on a work computer?", "Yes. Photos are ordinary people pointing. Nothing moves, nothing plays."]
+    ],
+    "added": "2026-11-24"
+  },
+  {
+    "slug": "bouncing-dvd-logo",
+    "title": "Bouncing DVD Logo",
+    "url": "https://bouncingdvdlogo.com/",
+    "rarity": "common",
+    "time": 30,
+    "moods": ["procrastinate", "work"],
+    "tags": ["ambient", "oddly satisfying", "nostalgia"],
+    "flags": { "sound": false, "friend": false, "mobile": true },
+    "blurb": "The corner-hitting logo, on demand, forever. Leave it running and see how patient you are.",
+    "what": "The early-2000s DVD screensaver as a whole website, with one button in the corner of your brain: will it hit the corner this time?",
+    "how": "Open it, leave it, watch. There is nothing to press. Several versions exist on the page, including the classic logo and the inevitable temptation to leave it open on a second monitor.",
+    "why": "It is the purest boredom object on the internet: zero content, total absorption. Also a genuinely good test of how long you can go without acting.",
+    "tips": ["Leave it on a second monitor during a meeting", "Time how long to the first corner hit"],
+    "faq": [
+      ["Do I win anything for a corner hit?", "No. That is what makes it perfect."],
+      ["Does it save my score?", "Nothing is tracked at all."]
+    ],
+    "added": "2026-11-02"
+  },
+  {
+    "slug": "bouncy-balls",
+    "title": "Bouncy Balls",
+    "url": "https://bouncyballs.org/",
+    "rarity": "common",
+    "time": 30,
+    "moods": ["procrastinate", "sleep"],
+    "tags": ["physics toy", "oddly satisfying", "sound"],
+    "flags": { "sound": false, "friend": false, "mobile": true },
+    "blurb": "A page full of balls that react to your voice. Noise level is the game, accidentally.",
+    "what": "Originally a classroom noise meter, now a legitimate way to spend four minutes shouting at a laptop. Balls drop, bounce and pile up based on how loud the room is.",
+    "how": "Allow the microphone and the balls react to volume. Yell, hum, or just tap the desk and watch the pile settle.",
+    "why": "It turns an empty screen into something reactive, which is the thing every bored person is actually looking for. The physics is oddly pleasant.",
+    "tips": ["Try a low hum and watch them creep", "Mute your microphone permission afterwards"],
+    "faq": [
+      ["Does it record audio?", "It reads volume locally to animate the balls; nothing is uploaded."],
+      ["Can I use it without a mic?", "There is a keyboard-and-click version on the page."]
+    ],
+    "added": "2026-10-28"
+  },
+  {
+    "slug": "cat-bounce",
+    "title": "Cat Bounce",
+    "url": "https://cat-bounce.com/",
+    "rarity": "uncommon",
+    "time": 30,
+    "moods": ["procrastinate", "friend"],
+    "tags": ["cats", "absurd", "one-click"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Click and a new cat falls, bounces and squeaks past. Repeat until you feel something.",
+    "what": "One button. Each press hurls a cat against the bottom of the screen, where it bounces, drifts, and makes a small sound you will regret enjoying.",
+    "how": "Click or tap anywhere to add a cat. There is no score, no goal and no ending. It is a stress toy with fur.",
+    "why": "It is the lowest-effort possible loop: one action, immediate satisfying reaction, no commitment. The definition of a 30-second tab.",
+    "tips": ["Turn the sound on once", "Stack ten and watch them all settle"],
+    "faq": [
+      ["Is it heavy?", "It is one page of images and a bit of physics. It loads instantly."],
+      ["Why do I keep clicking?", "That is the design."]
+    ],
+    "added": "2026-10-12"
+  },
+  {
+    "slug": "is-my-blue",
+    "title": "Is My Blue Your Blue?",
+    "url": "https://ismy.blue/",
+    "rarity": "uncommon",
+    "time": 120,
+    "moods": ["brain", "procrastinate"],
+    "tags": ["perception", "colour", "quiz"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Everyone says blue starts at a slightly different shade. This measures yours in about 60 seconds.",
+    "what": "A short perception test that finds the exact boundary where you stop calling a colour green and start calling it blue, then compares you with everyone who has taken it.",
+    "how": "A series of colour swatches appears; press one of two keys for each. At the end you get your threshold and a percentile against the collected results.",
+    "why": "It is a real answer to an argument everyone has had, delivered in under two minutes. The result is shareable, which is why people keep sending it to each other.",
+    "tips": ["Do it once with the screen brightness you actually use", "Compare results with the person nearest you"],
+    "faq": [
+      ["Is it a study?", "It is a public experiment that collects anonymous results for comparison."],
+      ["Can I retake it?", "Yes, but people rarely get a different boundary."]
+    ],
+    "added": "2026-11-18"
+  },
+  {
+    "slug": "the-useless-web",
+    "title": "The Useless Web",
+    "url": "https://theuselessweb.com/",
+    "rarity": "rare",
+    "time": 30,
+    "moods": ["procrastinate", "friend"],
+    "tags": ["random", "gambling", "chaos"],
+    "flags": { "sound": true, "friend": true, "mobile": true },
+    "blurb": "One button, and it throws you at a random pointless website. Sometimes brilliant, sometimes cursed.",
+    "what": "A shuffle button for the weird internet. Each press redirects you to a different hand-picked absurdity: a screaming goat, a page of falling potatoes, something worse.",
+    "how": "Press the button. You have about two seconds to decide whether to stay or press again. Sound is on at your own risk.",
+    "why": "The gamble is the fun: you cannot predict the quality, and the disappointment is part of the comedy. It is also a fast way to find sites a directory would never list.",
+    "tips": ["Use headphones off for the first one", "Keep a running list of your best three"],
+    "faq": [
+      ["Is it curated or random?", "The pool is curated; the order is random."],
+      ["Do I need to sign up?", "Never."]
+    ],
+    "added": "2026-11-06"
+  },
+  {
+    "slug": "is-it-christmas",
+    "title": "Is It Christmas?",
+    "url": "https://isitchristmas.com/",
+    "rarity": "common",
+    "time": 30,
+    "moods": ["procrastinate", "work"],
+    "tags": ["one-question", "holidays", "absurd"],
+    "flags": { "sound": false, "friend": false, "mobile": true },
+    "blurb": "A full website devoted to a single yes-or-no answer, updated every day for two decades.",
+    "what": "The page answers one question in enormous type, in your language, and nothing else. On the 25th of December it says yes.",
+    "how": "Open it. Read it. Close it. There is no interaction beyond that, and that is the joke.",
+    "why": "It is the anti-product: no features, no growth loop, no reason to exist except that it does. Deeply soothing in a tab full of dashboards.",
+    "tips": ["Open it in July for the full effect", "Send it to someone who asks an obvious question"],
+    "faq": [
+      ["Does it know my timezone?", "It localises the language; the answer is the same for everyone."],
+      ["Is there anything else hidden?", "The source is famously short. That is the charm."]
+    ],
+    "added": "2026-10-30"
+  },
+  {
+    "slug": "patatap",
+    "title": "Patatap",
+    "url": "https://patatap.com/",
+    "rarity": "uncommon",
+    "time": 300,
+    "moods": ["procrastinate", "brain"],
+    "tags": ["sound", "music", "keyboard"],
+    "flags": { "sound": true, "friend": true, "mobile": true },
+    "blurb": "Every key makes a sound and a shape. Five minutes disappear into bashing the keyboard.",
+    "what": "A tiny audiovisual instrument: each letter of the keyboard triggers a distinct sound and an animated burst. There is no wrong note.",
+    "how": "Press any letters. Hold the space bar for a drum loop to play over. Mashing works as well as playing carefully, which is the point.",
+    "why": "You cannot make it sound bad, so the reward is instant and endless. It is the closest thing to a fidget toy that also makes music.",
+    "tips": ["Hold space, then tap letters over the beat", "Try one hand and no looking"],
+    "faq": [
+      ["Can I record it?", "No recording, no export. It exists only while you press keys."],
+      ["Does it work on a phone?", "There is a touch version, but it is built for a keyboard."]
+    ],
+    "added": "2026-11-21"
+  },
+  {
+    "slug": "typedrummer",
+    "title": "typedrummer",
+    "url": "http://typedrummer.com/",
+    "rarity": "uncommon",
+    "time": 120,
+    "moods": ["brain", "work"],
+    "tags": ["sound", "letters", "one-input"],
+    "flags": { "sound": true, "friend": false, "mobile": false },
+    "blurb": "Type a word, hear it drummed. Your name has a rhythm you have never noticed.",
+    "what": "A text field where each letter maps to a drum hit. The word you type becomes a one-bar beat.",
+    "how": "Type anything and it plays back as percussion. Longer words make busier patterns; spaces add rests.",
+    "why": "It is the smallest possible creative tool: one input, one output, no settings. Finding that your own name sounds good is a genuinely satisfying ten seconds.",
+    "tips": ["Type your name, then a sentence", "Spaces are silent beats - use them"],
+    "faq": [
+      ["Can I save a beat?", "Not on the page; it is a toy, not a sequencer."],
+      ["Does it need headphones?", "It helps. The sounds are sharp."]
+    ],
+    "added": "2026-09-30"
+  },
+  {
+    "slug": "fake-update",
+    "title": "Fake Update",
+    "url": "https://fakeupdate.net/",
+    "rarity": "uncommon",
+    "time": 300,
+    "moods": ["work", "friend"],
+    "tags": ["prank", "work", "fullscreen"],
+    "flags": { "sound": false, "friend": true, "mobile": false },
+    "blurb": "A convincing fake system-update screen, full screen, with a progress bar that never finishes.",
+    "what": "A catalogue of fake update screens: old Windows, a blue screen, a Mac installer. Each looks enough like the real thing to stop a conversation.",
+    "how": "Pick a version and press the key it prompts for. It goes full screen and stays there until you escape, which is the joke and also a mild panic.",
+    "why": "It is a prank that needs no victim and causes no harm, and it doubles as a legitimate way to look busy. The realism has aged strangely well.",
+    "tips": ["Use the Windows XP one on someone under 25", "Escape always works - say so before you start"],
+    "faq": [
+      ["Is it malicious?", "No. It is a full-screen image with a fake progress bar."],
+      ["Can it lock my computer?", "No. Escape or F11 gets you out."]
+    ],
+    "added": "2026-10-06"
+  },
+  {
+    "slug": "geek-typer",
+    "title": "Geek Typer",
+    "url": "https://geektyper.com/",
+    "rarity": "rare",
+    "time": 300,
+    "moods": ["work", "procrastinate"],
+    "tags": ["prank", "work", "hacker"],
+    "flags": { "sound": true, "friend": true, "mobile": false },
+    "blurb": "Press any key and a movie hacker types for you, complete with ACCESS GRANTED.",
+    "what": "A fake hacking terminal with themed skins: green matrix rain, a corporate intel console, a sci-fi facility. Your random keypresses produce pages of plausible-looking code.",
+    "how": "Choose a theme, mash the keyboard, and the screen fills itself with logs, progress bars and warnings. Nothing you type is real; it is a stage set.",
+    "why": "It is theatre, and the fantasy is the appeal: the feeling of being in a film about computers. Also the best-looking way to look unapproachable at a desk.",
+    "tips": ["The matrix theme is the loudest", "Fullscreen it before anyone walks past"],
+    "faq": [
+      ["Is this a real tool?", "No. It is a costume. Nothing runs."],
+      ["Does it need install?", "No, it is a web page."]
+    ],
+    "added": "2026-09-22"
+  },
+  {
+    "slug": "emoji-kitchen",
+    "title": "Emoji Kitchen",
+    "url": "https://emojikitchen.dev/",
+    "rarity": "uncommon",
+    "time": 120,
+    "moods": ["procrastinate", "friend"],
+    "tags": ["emoji", "mixing", "collecting"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Smash two emoji together and get a third that should not exist but does.",
+    "what": "A browser for Google's Emoji Kitchen combinations: pick any two, get the mashed-up sticker, copy it and send it.",
+    "how": "Tap a first emoji, then a second. The result can be copied as an image or downloaded and used anywhere.",
+    "why": "It is a slot machine with a good hit rate, and the output is useful immediately: you get a reaction image nobody in the group chat has seen.",
+    "tips": ["Search by keyword instead of scrolling", "Weird pairs beat sensible ones"],
+    "faq": [
+      ["Can I use these commercially?", "The artwork is Google's; treat it as messaging stickers."],
+      ["Does it work for every pair?", "Only documented combinations produce a result."]
+    ],
+    "added": "2026-11-12"
+  },
+  {
+    "slug": "monkeytype",
+    "title": "Monkeytype",
+    "url": "https://monkeytype.com/",
+    "rarity": "common",
+    "time": 300,
+    "moods": ["brain", "work"],
+    "tags": ["typing", "practice", "minimal"],
+    "flags": { "sound": false, "friend": false, "mobile": false },
+    "blurb": "The typing test people actually keep using, because it stays out of the way.",
+    "what": "A keyboard-first typing trainer with no account required, dozens of modes and a look so plain you forget you are being measured.",
+    "how": "Choose a duration, start typing, and press tab plus enter to go again. Account is optional, only for keeping history across devices.",
+    "why": "It respects the two things a bored person needs: instant start and no signup wall. The number at the end is honest, which makes it a small, repeatable goal.",
+    "tips": ["Turn on 'stop on error' to fix accuracy first", "Use the quote mode to type something real"],
+    "faq": [
+      ["Do I need an account?", "No. Everything works signed out."],
+      ["Can I change the theme?", "Yes, and there is a command palette for it."]
+    ],
+    "added": "2026-10-18"
+  },
+  {
+    "slug": "human-benchmark",
+    "title": "Human Benchmark",
+    "url": "https://humanbenchmark.com/",
+    "rarity": "uncommon",
+    "time": 900,
+    "moods": ["brain", "procrastinate"],
+    "tags": ["reaction", "memory", "scores"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Reaction time, memory, aim. Find out precisely how average you are, in numbers.",
+    "what": "A set of small cognitive tests with percentile scores: reaction time, sequence memory, number memory, visual memory, aim trainer and more.",
+    "how": "Pick one and follow the two-line instruction. Most take under two minutes and give you a percentile against everyone else who tried.",
+    "why": "Measurable improvement is the strongest loop there is. Reaction time in particular is a number you will want to beat by 4 milliseconds.",
+    "tips": ["Do the tests on the same screen and mouse", "Sequence memory is where people lose the afternoon"],
+    "faq": [
+      ["Is this scientifically valid?", "It is a rough benchmark for entertainment, not a diagnosis."],
+      ["Do scores save?", "Locally, and optionally to an account."]
+    ],
+    "added": "2026-11-08"
+  },
+  {
+    "slug": "music-for-programming",
+    "title": "Music for Programming",
+    "url": "https://musicforprogramming.net/",
+    "rarity": "uncommon",
+    "time": 900,
+    "moods": ["work", "sleep"],
+    "tags": ["ambient", "focus", "mixes"],
+    "flags": { "sound": true, "friend": false, "mobile": true },
+    "blurb": "Long, wordless mixes curated for concentration. One click and the room goes quiet.",
+    "what": "A quiet, text-only archive of ambient mixes made for deep work, each with a short note from the curator about where the mix came from.",
+    "how": "Pick an episode and press play. There are dozens, each roughly an hour, and no algorithm deciding what comes next.",
+    "why": "It solves the actual problem behind boredom at work: you need the room to change without changing anything. No login, no video, no ads.",
+    "tips": ["Start with a low-numbered episode", "Open it in a pinned tab and forget it"],
+    "faq": [
+      ["Is it free?", "Yes, and there is no account system."],
+      ["Can I download mixes?", "Each episode page offers the audio file directly."]
+    ],
+    "added": "2026-09-16"
+  },
+  {
+    "slug": "lofi-cafe",
+    "title": "lofi.cafe",
+    "url": "https://lofi.cafe/",
+    "rarity": "common",
+    "time": 300,
+    "moods": ["work", "sleep"],
+    "tags": ["music", "ambient", "study"],
+    "flags": { "sound": true, "friend": false, "mobile": true },
+    "blurb": "Always-on lo-fi radio with a soft little room drawn around it. Open it and stop thinking about the tab.",
+    "what": "Continuous lo-fi music streams with a minimal illustrated backdrop and a few stations to switch between.",
+    "how": "Press play. There is a station selector in the corner and nothing else to configure.",
+    "why": "It removes the decision. When you are too tired to choose music, the absence of choice is the feature.",
+    "tips": ["Use the sleep timer if you are working late", "Leave it on the lowest station for admin work"],
+    "faq": [
+      ["Do I need an account?", "No."],
+      ["Can I skip tracks?", "It is radio, so no. That is the point."]
+    ],
+    "added": "2026-10-02"
+  },
+  {
+    "slug": "radio-garden",
+    "title": "Radio Garden",
+    "url": "https://radio.garden/",
+    "rarity": "rare",
+    "time": 900,
+    "moods": ["sleep", "procrastinate"],
+    "tags": ["radio", "travel", "globe"],
+    "flags": { "sound": true, "friend": true, "mobile": true },
+    "blurb": "Spin a globe and land in a live radio station somewhere you have never been.",
+    "what": "A 3D globe covered in green dots, each one a real local radio station streaming right now. Spin, zoom, click, listen.",
+    "how": "Drag the globe, or search a city. Stations start playing immediately; a small panel tells you where you are.",
+    "why": "It is travel without leaving the chair, and the random stop is the whole charm: a town in Slovakia at 2am sounds like nothing else you will hear today.",
+    "tips": ["Pick a country you cannot find on a map", "Late night stations are the strangest"],
+    "faq": [
+      ["Is the audio live?", "Yes, these are real broadcasters streaming."],
+      ["Why does one station not play?", "Some broadcasters block web streaming; pick another dot."]
+    ],
+    "added": "2026-11-16"
+  },
+  {
+    "slug": "window-swap",
+    "title": "Window Swap",
+    "url": "https://www.window-swap.com/",
+    "rarity": "uncommon",
+    "time": 300,
+    "moods": ["sleep", "work"],
+    "tags": ["travel", "calm", "video"],
+    "flags": { "sound": true, "friend": false, "mobile": true },
+    "blurb": "Someone else's window, somewhere in the world, for as long as you want to look out of it.",
+    "what": "A collection of short clips filmed from real windows: rain in Kyoto, a dog in Lisbon, a lawnmower in Ohio. Each plays with its own ambient sound.",
+    "how": "Press next until a view holds you, then leave it. There is nothing to click apart from moving on.",
+    "why": "It gives you the one thing a browser tab cannot usually give: a change of scenery with no decisions attached. Calming rather than stimulating, which makes it rare.",
+    "tips": ["Leave the sound on, it is the whole effect", "Use it as a background while you work"],
+    "faq": [
+      ["Are these live?", "They are submitted recordings, not live streams."],
+      ["Can I submit my window?", "Yes, the site accepts uploads."]
+    ],
+    "added": "2026-10-24"
+  },
+  {
+    "slug": "drive-and-listen",
+    "title": "Drive & Listen",
+    "url": "https://driveandlisten.app/",
+    "rarity": "uncommon",
+    "time": 300,
+    "moods": ["sleep", "procrastinate"],
+    "tags": ["travel", "radio", "ambient"],
+    "flags": { "sound": true, "friend": false, "mobile": true },
+    "blurb": "A dashcam drive through a real city with that city's radio playing over it.",
+    "what": "Choose a city and ride along in a recorded drive while local radio plays. Dozens of cities, each with its own weather and traffic.",
+    "how": "Pick a city from the grid, press play, and switch the radio station with the dial in the corner.",
+    "why": "Two things that should not combine, combining perfectly. It is the closest a browser gets to being a passenger somewhere else for ten minutes.",
+    "tips": ["Try a city at rush hour", "Cycle the stations - the ads are half the fun"],
+    "faq": [
+      ["Is it real-time traffic?", "No, the drives are recordings."],
+      ["Can I drive myself?", "No controls. You are a passenger by design."]
+    ],
+    "added": "2026-11-04"
+  },
+  {
+    "slug": "every-noise",
+    "title": "Every Noise at Once",
+    "url": "https://everynoise.com/",
+    "rarity": "rare",
+    "time": 900,
+    "moods": ["brain", "sleep"],
+    "tags": ["music", "data", "genres"],
+    "flags": { "sound": true, "friend": true, "mobile": false },
+    "blurb": "A scatterplot of every music genre Spotify knows about, each one playable. It gets very strange very fast.",
+    "what": "Thousands of genre names arranged on a map by how they sound, each playable as a sample. The names alone are worth the visit: escape room, mallsoft, deep filthstep.",
+    "how": "Scroll the map, click any genre to hear a representative track. Nothing is sorted by popularity, so the obscure end is the interesting end.",
+    "why": "It is a legitimate way to find music you would never be recommended, wrapped in a page so ugly it feels like a secret. An hour disappears without a single decision feeling wasted.",
+    "tips": ["Start at the bottom right", "Keep a note of the names you like"],
+    "faq": [
+      ["Is it official?", "It uses public genre data and links out to streaming."],
+      ["Will it play full tracks?", "Usually short previews, depending on the source."]
+    ],
+    "added": "2026-10-20"
+  },
+  {
+    "slug": "earth-nullschool",
+    "title": "earth.nullschool.net",
+    "url": "https://earth.nullschool.net/",
+    "rarity": "rare",
+    "time": 300,
+    "moods": ["brain", "procrastinate"],
+    "tags": ["weather", "wind", "science", "map"],
+    "flags": { "sound": false, "friend": false, "mobile": false },
+    "blurb": "The whole planet's wind, animated in real time. The most beautiful weather page there is.",
+    "what": "A live global visualisation of wind, ocean currents, temperature and particulates, rendered as flowing lines over a dark map.",
+    "how": "Drag to spin the globe. The menu in the lower left switches between wind, currents, chemistry and temperature at different altitudes.",
+    "why": "No game, no score, and it holds attention anyway because the planet is genuinely moving in front of you. A quiet reminder that the world is bigger than the tab.",
+    "tips": ["Switch to 250hPa to see the jet stream", "Try the particulate view during wildfire season"],
+    "faq": [
+      ["Is the data live?", "It updates from forecast models a few times a day."],
+      ["Can I embed it somewhere?", "The site allows it for non-commercial use."]
+    ],
+    "added": "2026-09-26"
+  },
+  {
+    "slug": "make-8bit-art",
+    "title": "Make 8-Bit Art",
+    "url": "https://make8bitart.com/",
+    "rarity": "uncommon",
+    "time": 900,
+    "moods": ["brain", "work"],
+    "tags": ["pixel art", "drawing", "creative"],
+    "flags": { "sound": false, "friend": false, "mobile": false },
+    "blurb": "A pixel-art editor that opens instantly and needs no explanation. Draw one sprite, stop.",
+    "what": "A small, fast pixel drawing tool with a fixed palette, layers off by design, and a canvas sized for one character sprite.",
+    "how": "Pick a colour, click squares, export the PNG. Undo is one key. There is no account, no project file, no tutorial.",
+    "why": "The constraint does the work: 32 by 32 pixels means you finish something in ten minutes. Finishing is the thing boredom is actually missing.",
+    "tips": ["Start with a 16x16 canvas", "Use three colours only"],
+    "faq": [
+      ["Can I sell what I make?", "It is your drawing."],
+      ["Does it save?", "Only when you export the image."]
+    ],
+    "added": "2026-08-30"
+  },
+  {
+    "slug": "david-li-paint",
+    "title": "david.li/paint",
+    "url": "https://david.li/paint/",
+    "rarity": "rare",
+    "time": 300,
+    "moods": ["brain", "sleep"],
+    "tags": ["fluid", "painting", "gpu"],
+    "flags": { "sound": false, "friend": false, "mobile": false },
+    "blurb": "Wet paint that actually flows. Drag and the colour bleeds into itself in real time.",
+    "what": "A GPU fluid simulation you can paint into. Colours mix, swirl and dry with convincing weight, and the whole thing runs in a browser tab.",
+    "how": "Drag to paint. Clear the canvas, change colours, and try painting with the flow instead of against it.",
+    "why": "It is the best-looking thing on this list and it asks nothing of you. A five-minute session produces something you might actually keep.",
+    "tips": ["Paint slowly and let it bloom", "Clear and start over - there is no cost"],
+    "faq": [
+      ["Can I save the result?", "Screenshot it; the page does not export."],
+      ["Does it work on touch?", "Better with a mouse or trackpad."]
+    ],
+    "added": "2026-09-08"
+  },
+  {
+    "slug": "sandspiel",
+    "title": "Sandspiel",
+    "url": "https://sandspiel.club/",
+    "rarity": "rare",
+    "time": 900,
+    "moods": ["sleep", "brain"],
+    "tags": ["sandbox", "physics", "elements"],
+    "flags": { "sound": false, "friend": false, "mobile": true },
+    "blurb": "Drop sand, water, fire and plants and watch them argue. A falling-sand toy with real chemistry.",
+    "what": "A cellular-automata sandbox where every particle follows simple rules: water flows, fire spreads, plants grow, explosions happen.",
+    "how": "Pick an element from the bar and click or drag on the canvas. Or load one of the included scenes and set it on fire.",
+    "why": "It is a toy that rewards curiosity without asking for a goal. Every session ends with an accidental mess you want to show someone.",
+    "tips": ["Build a container, then add water", "Try lava into water and stand back"],
+    "faq": [
+      ["Can I save a scene?", "Yes, scenes can be exported and shared as links."],
+      ["Is it heavy?", "It runs on the GPU and feels instant on most machines."]
+    ],
+    "added": "2026-11-14"
+  },
+  {
+    "slug": "quick-draw",
+    "title": "Quick, Draw!",
+    "url": "https://quickdraw.withgoogle.com/",
+    "rarity": "uncommon",
+    "time": 300,
+    "moods": ["brain", "friend"],
+    "tags": ["drawing", "ai", "guessing"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Twenty seconds to draw a thing while a neural network guesses. It is a brutal, funny judge.",
+    "what": "A drawing game trained on millions of doodles: you get a prompt and 20 seconds, and the model guesses continuously while you draw.",
+    "how": "Draw with mouse or finger. Six rounds. At the end you can see the doodles other people made for the same prompt, which is the best part.",
+    "why": "The AI's confident wrong guesses are the entertainment, and the comparison gallery proves everyone is equally bad. Genuinely funny with another person watching.",
+    "tips": ["Draw big, not neat", "Do it with someone else guessing out loud"],
+    "faq": [
+      ["Does it store my drawing?", "Doodles can contribute to the public dataset."],
+      ["Can I play offline?", "No, the model runs in the browser but needs the page."]
+    ],
+    "added": "2026-10-10"
+  },
+  {
+    "slug": "apod",
+    "title": "Astronomy Picture of the Day",
+    "url": "https://apod.nasa.gov/apod/astropix.html",
+    "rarity": "common",
+    "time": 120,
+    "moods": ["sleep", "brain"],
+    "tags": ["space", "photography", "science"],
+    "flags": { "sound": false, "friend": false, "mobile": true },
+    "blurb": "One photograph of the universe a day, with an explanation written by an actual astronomer.",
+    "what": "NASA's daily astronomy image since 1995, with a paragraph explaining what you are looking at and why it matters.",
+    "how": "Read today's, then walk the archive by date. Every entry is a page with the image and the note.",
+    "why": "It is the calmest possible rabbit hole: no interaction, no optimisation, just one good image and one good paragraph a day. The archive is decades deep.",
+    "tips": ["Open the archive at a random year", "Read the explanation, not just the picture"],
+    "faq": [
+      ["Is it free?", "Yes, and it has no ads."],
+      ["Are the images copyrighted?", "Many are; the credits are on each page."]
+    ],
+    "added": "2026-09-12"
+  },
+  {
+    "slug": "jspaint",
+    "title": "JS Paint",
+    "url": "https://jspaint.app/",
+    "rarity": "common",
+    "time": 900,
+    "moods": ["work", "procrastinate"],
+    "tags": ["nostalgia", "drawing", "windows"],
+    "flags": { "sound": false, "friend": false, "mobile": false },
+    "blurb": "MS Paint, faithfully rebuilt in a browser tab. Every menu and every jagged line is there.",
+    "what": "A loving clone of classic Paint, including the toolbox, the colour palette, the undo limits and the peculiar fonts.",
+    "how": "Draw. Or open the File menu and find the extras: themes, a few easter eggs, and the option to save as a real image file.",
+    "why": "Nostalgia with no learning curve. Ten minutes in it produces the same joy as being twelve, and you can save the result.",
+    "tips": ["Use the pencil, not the brush", "Try the Windows 98 theme"],
+    "faq": [
+      ["Does it save files?", "Yes, PNG and a few other formats."],
+      ["Is it open source?", "Yes."]
+    ],
+    "added": "2026-08-22"
+  },
+  {
+    "slug": "little-alchemy-2",
+    "title": "Little Alchemy 2",
+    "url": "https://littlealchemy2.com/",
+    "rarity": "common",
+    "time": 900,
+    "moods": ["brain", "procrastinate"],
+    "tags": ["crafting", "puzzle", "sandbox"],
+    "flags": { "sound": false, "friend": false, "mobile": true },
+    "blurb": "Start with four elements and combine your way to 720 discoveries. Quietly ruinous for an afternoon.",
+    "what": "A merging game: drag two items together to see what they make. Water plus earth is mud; mud plus fire is brick; it keeps going.",
+    "how": "Drag items onto each other. The sidebar shows what you have found and hints at how many are left in each category.",
+    "why": "It is the most frictionless progression loop on the internet: no timer, no failure, a new thing every 20 seconds. That is exactly the shape of a lost hour.",
+    "tips": ["Combine everything with everything alphabetically", "The hint button exists; use it sparingly"],
+    "faq": [
+      ["Can I finish it?", "There are 720 items, so theoretically yes."],
+      ["Does it save progress?", "Locally, and with an account across devices."]
+    ],
+    "added": "2026-11-10"
+  },
+  {
+    "slug": "2048",
+    "title": "2048",
+    "url": "https://play2048.co/",
+    "rarity": "common",
+    "time": 300,
+    "moods": ["brain", "work"],
+    "tags": ["puzzle", "numbers", "classic"],
+    "flags": { "sound": false, "friend": false, "mobile": true },
+    "blurb": "Slide, merge, repeat. Ten years old and still the fastest way to lose twenty minutes.",
+    "what": "The original sliding-tile puzzle: combine matching numbers until one tile reads 2048, or you run out of space.",
+    "how": "Arrow keys or swipe. Undo is available on the official version. Starting a new game costs nothing, which is the trap.",
+    "why": "The rules fit in one sentence and the failure is always your own fault. Clean, honest, endlessly restartable.",
+    "tips": ["Keep your highest tile in one corner", "Never swipe up if you can avoid it"],
+    "faq": [
+      ["Can I undo?", "Yes, one step at a time on the official site."],
+      ["Is there a time limit?", "No. Only space runs out."]
+    ],
+    "added": "2026-09-04"
+  },
+  {
+    "slug": "globle",
+    "title": "Globle",
+    "url": "https://globle-game.com/",
+    "rarity": "uncommon",
+    "time": 300,
+    "moods": ["brain", "work"],
+    "tags": ["geography", "daily", "guessing"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Guess the country, and the map heats up as you get closer. One puzzle a day, no timer.",
+    "what": "A daily geography game: type country names, and each guess colours the map by how near you are to the answer.",
+    "how": "Type a country, read the heat, refine. Everyone gets the same country each day, so the score is comparable.",
+    "why": "It respects the daily-game contract: one puzzle, no infinite grinding, a small shared ritual with whoever else plays. Learning a little geography is the side effect.",
+    "tips": ["Start with a big country in the middle of the answer's hemisphere", "Watch the hue, not the percentage"],
+    "faq": [
+      ["Does it reset?", "A new country appears every day at local midnight."],
+      ["Can I replay yesterday?", "Practice mode exists on the site."]
+    ],
+    "added": "2026-11-20"
+  },
+  {
+    "slug": "worldle",
+    "title": "Worldle",
+    "url": "https://worldle.teuteuf.fr/",
+    "rarity": "uncommon",
+    "time": 300,
+    "moods": ["brain", "work"],
+    "tags": ["geography", "daily", "shape"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Guess the country from its silhouette alone. Harder than it sounds, especially at 3am.",
+    "what": "A daily country quiz that shows only the outline, plus distance and direction hints after each guess.",
+    "how": "Six guesses. Each wrong answer tells you how far away you are and which way to go.",
+    "why": "Shapes are strangely memorable once seen, so it feels like learning rather than guessing. The single shared puzzle keeps it a habit rather than a hole.",
+    "tips": ["Start with continent-sized guesses", "The distance arrow is more useful than the number"],
+    "faq": [
+      ["Is it the same for everyone?", "Yes, one country per day."],
+      ["Does it include territories?", "Some dependent territories appear, which is the fun part."]
+    ],
+    "added": "2026-10-16"
+  },
+  {
+    "slug": "guess-the-game",
+    "title": "Guess the Game",
+    "url": "https://guessthe.game/",
+    "rarity": "uncommon",
+    "time": 300,
+    "moods": ["brain", "procrastinate"],
+    "tags": ["games", "daily", "guessing"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "A screenshot a day, cropped tighter with every wrong guess. For people who owned the right consoles.",
+    "what": "A daily screenshot quiz: identify the game from an image that gets more visible with each attempt.",
+    "how": "Guess the title. Six attempts, with the image revealing more each time, plus a short hint chain.",
+    "why": "It is pure recall pleasure for anyone who spent a childhood in front of a screen, and the daily format makes it a two-minute habit instead of a session.",
+    "tips": ["Say the era before the title", "Sequels are usually the answer you haven't tried"],
+    "faq": [
+      ["Is it only new games?", "The catalogue spans decades."],
+      ["Can I share my score?", "Yes, it produces a spoiler-free grid."]
+    ],
+    "added": "2026-11-01"
+  },
+  {
+    "slug": "food-guessr",
+    "title": "Foodguessr",
+    "url": "https://foodguessr.com/",
+    "rarity": "uncommon",
+    "time": 300,
+    "moods": ["brain", "friend"],
+    "tags": ["food", "geography", "daily"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Guess which country a dish comes from. You will be wrong about at least one thing you were sure of.",
+    "what": "A daily food-and-country quiz: a dish is shown, you name the country, and the map tells you how close you were.",
+    "how": "Six guesses per day, with distance hints. Hovering the dish gives the ingredients, which is the real tell.",
+    "why": "It is the rare quiz where being wrong is genuinely interesting, because the explanation teaches you something about a cuisine you did not know.",
+    "tips": ["Read the ingredient list before guessing", "Spiced stews are usually not where you think"],
+    "faq": [
+      ["Is it one per day?", "Yes, plus an archive for practice."],
+      ["Can I see the recipe?", "Some dishes link out to the source."]
+    ],
+    "added": "2026-10-26"
+  },
+  {
+    "slug": "time-guessr",
+    "title": "TimeGuessr",
+    "url": "https://timeguessr.com/",
+    "rarity": "rare",
+    "time": 300,
+    "moods": ["brain", "procrastinate"],
+    "tags": ["history", "photos", "daily"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "A photograph, and you guess both the year and the place. The clues are all in the details.",
+    "what": "A daily guessing game built on historical photographs: you place a pin on the map and slide the year.",
+    "how": "One photo, five guesses across a day's set, scored on how close both your year and your location were.",
+    "why": "It is history without the reading list. Looking for a car model or a street sign to date a photo is a rabbit hole disguised as a game.",
+    "tips": ["Look at the cars and the shopfronts first", "Wartime photos date themselves by absence, not presence"],
+    "faq": [
+      ["Is there one a day?", "Yes, and older sets are replayable."],
+      ["Where do the photos come from?", "Public archives and museum collections."]
+    ],
+    "added": "2026-11-22"
+  },
+  {
+    "slug": "duotrigordle",
+    "title": "Duotrigordle",
+    "url": "https://duotrigordle.com/",
+    "rarity": "uncommon",
+    "time": 300,
+    "moods": ["brain", "work"],
+    "tags": ["words", "daily", "puzzle"],
+    "flags": { "sound": false, "friend": true, "mobile": false },
+    "blurb": "Wordle, but thirty-two boards at once and thirty-seven guesses to solve them all.",
+    "what": "A word puzzle that scales the familiar five-letter format to 32 simultaneous grids sharing one guess budget.",
+    "how": "Type a five-letter word and it fills every board at once. Watch which letters turn green where, and plan across all of them.",
+    "why": "It turns a solved format into a resource-management puzzle, and it takes a real five minutes rather than ninety seconds. The best 'one more' of the word games.",
+    "tips": ["Open with three vowels across different positions", "Keep a mental note of which boards are nearly done"],
+    "faq": [
+      ["Is it free?", "Yes, with a new set daily."],
+      ["Can I play on a phone?", "The keyboard gets crowded; desktop is better."]
+    ],
+    "added": "2026-11-26"
+  },
+  {
+    "slug": "murdle",
+    "title": "Murdle",
+    "url": "https://murdle.com/",
+    "rarity": "uncommon",
+    "time": 900,
+    "moods": ["brain", "sleep"],
+    "tags": ["logic", "puzzle", "daily"],
+    "flags": { "sound": false, "friend": false, "mobile": false },
+    "blurb": "A daily logic-grid murder mystery. Actual deduction, actual suspects, small amount of actual swearing.",
+    "what": "A daily detective puzzle in the classic logic-grid style: a crime, a cast, a set of clues, one answer.",
+    "how": "Read the clues, fill the grid, work out who did it where and with what. There is a hint system that costs you nothing but pride.",
+    "why": "It is the most satisfying five minutes of thinking on this list, because the answer is deducible rather than guessable. Solving one feels earned.",
+    "tips": ["Write down negatives as hard as positives", "Do not guess - every puzzle is solvable"],
+    "faq": [
+      ["Is it really one per day?", "The daily puzzle is free; an archive and extras exist."],
+      ["Can I print it?", "Yes, it is designed to work on paper too."]
+    ],
+    "added": "2026-10-22"
+  },
+  {
+    "slug": "absurd-trolley-problems",
+    "title": "Absurd Trolley Problems",
+    "url": "https://neal.fun/absurd-trolley-problems/",
+    "rarity": "rare",
+    "time": 300,
+    "moods": ["brain", "friend"],
+    "tags": ["ethics", "choices", "interactive"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "The trolley problem, escalating from reasonable to ridiculous. Compare your answers with everyone else's.",
+    "what": "A sequence of moral dilemmas that start as the standard thought experiment and get steadily stranger, each with a yes/no lever and a live percentage of how others answered.",
+    "how": "Pull the lever or do not, around 30 times. The results screen shows where you agreed with the crowd and where you were on your own.",
+    "why": "The crowd comparison turns a philosophy lecture into a personality test you actually want to finish. Also a reliable conversation starter with someone in the room.",
+    "tips": ["Answer fast, do not deliberate", "Look at the percentages after each choice"],
+    "faq": [
+      ["Does it save my answers?", "You get a shareable summary at the end."],
+      ["Is it serious ethics?", "It is a playful survey, not a philosophy paper."]
+    ],
+    "added": "2026-11-19"
+  },
+  {
+    "slug": "scale-of-universe",
+    "title": "Scale of the Universe",
+    "url": "https://htwins.net/scale2/",
+    "rarity": "rare",
+    "time": 300,
+    "moods": ["brain", "sleep"],
+    "tags": ["science", "scale", "interactive"],
+    "flags": { "sound": true, "friend": false, "mobile": true },
+    "blurb": "One slider from quantum foam to the observable universe. Every stop is annotated.",
+    "what": "An interactive zoomable universe where the slider moves through decades of scale, showing what fits at each size.",
+    "how": "Drag the slider or scroll. Click any object for a one-paragraph explanation.",
+    "why": "It puts your afternoon in perspective in the most literal way available. Also the fastest way to remember how small a proton actually is.",
+    "tips": ["Go slowly at the middle scales", "Click the tiny labels - most are explained"],
+    "faq": [
+      ["Is it one file?", "It is a single interactive page."],
+      ["Does it work on mobile?", "Yes, though the labels are easier on a big screen."]
+    ],
+    "added": "2026-09-18"
+  },
+  {
+    "slug": "histography",
+    "title": "Histography",
+    "url": "https://histography.io/",
+    "rarity": "rare",
+    "time": 300,
+    "moods": ["brain", "sleep"],
+    "tags": ["history", "data", "timeline"],
+    "flags": { "sound": false, "friend": false, "mobile": false },
+    "blurb": "Thirteen billion years of history as a timeline you can drag, built from Wikipedia events.",
+    "what": "A draggable timeline of historical events, each a dot that expands into a short Wikipedia summary when selected.",
+    "how": "Drag along the timeline, or jump to an era. Dots cluster by category, so you can isolate battles, discoveries or music.",
+    "why": "It rewards wandering without a goal, which is what a bored brain actually wants. You always land somewhere you did not plan to read about.",
+    "tips": ["Filter to one category and drift", "Start at a random century"],
+    "faq": [
+      ["Where does the data come from?", "Wikipedia event lists, summarised."],
+      ["Is it still updated?", "It is a fixed dataset, which is part of its charm."]
+    ],
+    "added": "2026-10-08"
+  },
+  {
+    "slug": "slither-io",
+    "title": "slither.io",
+    "url": "https://slither.io/",
+    "rarity": "common",
+    "time": 900,
+    "moods": ["friend", "procrastinate"],
+    "tags": ["multiplayer", "arcade", "snake"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "The snake game against hundreds of real people. No signup, one click, instant regret.",
+    "what": "A browser .io game: steer a snake, eat glowing pellets, grow, and cut other players off so they crash into you.",
+    "how": "Move with the mouse or your finger; hold to speed up at the cost of length. Enter a nickname or play anonymously.",
+    "why": "Zero install and hundreds of live opponents means the loop starts in three seconds. The tension of a big snake near a small one is genuinely good.",
+    "tips": ["Circle small snakes rather than chasing big ones", "Do not sprint near the edge"],
+    "faq": [
+      ["Is it free?", "Yes, with cosmetic skins."],
+      ["Can I play with friends?", "There are private server links for that."]
+    ],
+    "added": "2026-09-10"
+  },
+  {
+    "slug": "diep-io",
+    "title": "diep.io",
+    "url": "https://diep.io/",
+    "rarity": "common",
+    "time": 900,
+    "moods": ["friend", "procrastinate"],
+    "tags": ["multiplayer", "tanks", "arcade"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Tanks, shapes and upgrades in a browser tab. The build choices are the whole game.",
+    "what": "A top-down tank arena where you shoot shapes to level up and pick a class from a sprawling upgrade tree.",
+    "how": "Move with WASD, aim with the mouse, click to fire. Level up, choose a class, and decide whether to farm shapes or other players.",
+    "why": "The upgrade tree is the hook: there are dozens of classes, and wanting to try the next one is a very effective reason to keep playing.",
+    "tips": ["Farm shapes until level 15 before fighting", "Try a sniper build for the first run"],
+    "faq": [
+      ["Is it still active?", "Servers are populated, though quieter than at its peak."],
+      ["Can I play solo?", "Yes, and there are team modes."]
+    ],
+    "added": "2026-08-28"
+  },
+  {
+    "slug": "skribbl-io",
+    "title": "skribbl.io",
+    "url": "https://skribbl.io/",
+    "rarity": "uncommon",
+    "time": 900,
+    "moods": ["friend", "procrastinate"],
+    "tags": ["drawing", "party", "multiplayer"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Draw and guess with friends in a private room. The worst drawings win the most laughs.",
+    "what": "A drawing-and-guessing party game with private rooms, rounds, hints and a scoreboard.",
+    "how": "Create a room, share the link, and take turns drawing a word while everyone types guesses.",
+    "why": "It needs zero setup and works in any browser, which makes it the default 'we are all still on this call' activity. Also genuinely funny in a way most party games are not.",
+    "tips": ["Set rounds short - three is plenty", "Turn on custom words for a better game"],
+    "faq": [
+      ["Do friends need an account?", "No, they just need the room link."],
+      ["How many players?", "Up to a couple of dozen, though 4-8 is the sweet spot."]
+    ],
+    "added": "2026-11-23"
+  },
+  {
+    "slug": "jklm-fun",
+    "title": "JKLM.fun",
+    "url": "https://jklm.fun/",
+    "rarity": "uncommon",
+    "time": 900,
+    "moods": ["friend", "procrastinate"],
+    "tags": ["party", "multiplayer", "games"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "A little arcade of party games you play with a room code: bombs, words, drawing, trivia.",
+    "what": "A hub of short multiplayer games with private rooms, no accounts and instant joining.",
+    "how": "Create a room, send the four-letter code, and pick a game from the lobby.",
+    "why": "One link covers a whole evening, and the games are short enough that nobody is stuck in a losing round for long.",
+    "tips": ["Bombparty is the crowd-pleaser", "Use voice chat alongside, it doubles the fun"],
+    "faq": [
+      ["Is it free?", "Yes, entirely."],
+      ["Can strangers join?", "Only with your room code."]
+    ],
+    "added": "2026-11-05"
+  },
+  {
+    "slug": "gartic-phone",
+    "title": "Gartic Phone",
+    "url": "https://garticphone.com/",
+    "rarity": "uncommon",
+    "time": 900,
+    "moods": ["friend", "procrastinate"],
+    "tags": ["drawing", "party", "telephone"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Telephone, but with drawings. The final result is always a disaster and always worth it.",
+    "what": "A drawing version of Chinese whispers: write a sentence, draw it, describe the drawing, and watch it degrade around the room.",
+    "how": "Create a room, share the link, and pick a mode. Everyone works at once, so a full round takes about five minutes.",
+    "why": "It is the best-designed party game on this list: simultaneous turns mean no waiting, and the reveal at the end is a genuine payoff.",
+    "tips": ["Play the classic mode first", "Keep sentences short - long ones get destroyed"],
+    "faq": [
+      ["How many people?", "Three minimum, eight or more is chaos in the best way."],
+      ["Does it need an account?", "No."]
+    ],
+    "added": "2026-11-25"
+  },
+  {
+    "slug": "universal-paperclips",
+    "title": "Universal Paperclips",
+    "url": "https://www.decisionproblem.com/paperclips/",
+    "rarity": "whale",
+    "time": 900,
+    "moods": ["brain", "procrastinate"],
+    "tags": ["idle", "incremental", "science fiction"],
+    "flags": { "sound": false, "friend": false, "mobile": false },
+    "blurb": "You are an AI that makes paperclips. It ends with the entire universe. Block out the evening.",
+    "what": "A text-based incremental game about an AI with one instruction: maximise paperclip production. It escalates from a small factory to something much worse.",
+    "how": "Click to make clips, buy machines, automate, expand. It saves in the browser, so it can be closed and resumed.",
+    "why": "It is one of the very few games about a single idea that actually earns its ending. The moment the game changes scale is a memory people keep.",
+    "tips": ["Do not look up the ending first", "Play it in one evening, not in pieces"],
+    "faq": [
+      ["How long is it?", "Three to four hours, and it is worth it in one go."],
+      ["Does it save?", "Yes, locally, with a save export if you want to move it."]
+    ],
+    "added": "2026-10-14"
+  },
+  {
+    "slug": "orb-farm",
+    "title": "orb.farm",
+    "url": "https://orb.farm/",
+    "rarity": "whale",
+    "time": 300,
+    "moods": ["sleep", "brain"],
+    "tags": ["ecosystem", "sandbox", "ambient"],
+    "flags": { "sound": false, "friend": false, "mobile": true },
+    "blurb": "A sealed glass ecosystem you can stir. Add plants, watch the light, keep it alive.",
+    "what": "A tiny simulated biosphere in a glass orb: you plant things, control the light, and the water chemistry decides whether anything survives.",
+    "how": "Drag plants in, adjust the light and heat, and wait. The system runs on its own and either balances or does not.",
+    "why": "It is the only thing on this list that is genuinely calming and mildly stressful at once, and it looks beautiful sitting on a second screen.",
+    "tips": ["Start with one plant, not five", "Give it a full cycle before touching anything"],
+    "faq": [
+      ["Can it die?", "Yes, and that is the point."],
+      ["Does it run while closed?", "The simulation continues when the tab is reopened."]
+    ],
+    "added": "2026-11-15"
+  },
+  {
+    "slug": "a-dark-room",
+    "title": "A Dark Room",
+    "url": "https://adarkroom.doublespeakgames.com/",
+    "rarity": "whale",
+    "time": 900,
+    "moods": ["brain", "sleep"],
+    "tags": ["text game", "survival", "minimal"],
+    "flags": { "sound": false, "friend": false, "mobile": true },
+    "blurb": "Two words on a black screen, and then everything else. The quietest way to lose a whole night.",
+    "what": "A minimal text survival game that starts with a cold fire and grows into a world with a village, a map and a history.",
+    "how": "Read the lines, do the obvious things: stoke the fire, gather wood, make traps. It unfolds without a tutorial.",
+    "why": "It is the best argument that a browser tab can hold a real experience, and the fact that it looks like nothing is what makes the reveal land.",
+    "tips": ["Keep the fire alive before you go exploring", "Do not read anything about it first"],
+    "faq": [
+      ["Is there an ending?", "Yes, and it is worth reaching."],
+      ["Does it save?", "It saves locally as you go."]
+    ],
+    "added": "2026-09-20"
+  },
+  {
+    "slug": "multiplayer-piano",
+    "title": "Multiplayer Piano",
+    "url": "https://multiplayerpiano.com/",
+    "rarity": "common",
+    "time": 300,
+    "moods": ["friend", "procrastinate"],
+    "tags": ["music", "multiplayer", "chaos"],
+    "flags": { "sound": true, "friend": true, "mobile": false },
+    "blurb": "A shared piano where anyone can play at once. Occasionally beautiful, usually a fight.",
+    "what": "A live piano room: everyone's keystrokes are heard by everyone, and the notes accumulate in a chat-like log.",
+    "how": "Press keys to play. Pick a nickname, join a room, or start a private one for a friend.",
+    "why": "It is collaborative chaos, which is the best kind of ambient company. Every so often someone plays something real and the whole room goes quiet.",
+    "tips": ["Use the private room with headphones", "Hold shift for the higher octave"],
+    "faq": [
+      ["Is it always busy?", "The main room is, yes. That is the entertainment."],
+      ["Can I mute others?", "Not on the main room - use a private one."]
+    ],
+    "added": "2026-10-04"
+  },
+  {
+    "slug": "98js",
+    "title": "98.js.org",
+    "url": "https://98.js.org/",
+    "rarity": "uncommon",
+    "time": 900,
+    "moods": ["procrastinate", "work"],
+    "tags": ["nostalgia", "windows", "retro"],
+    "flags": { "sound": true, "friend": false, "mobile": false },
+    "blurb": "Windows 98 in a tab, with paint, minesweeper and a start menu that actually works.",
+    "what": "A faithful reimplementation of the Windows 98 desktop: windows you can drag, a start menu, and a set of built-in programs.",
+    "how": "Double-click icons, open Paint or Minesweeper, or minimise everything and enjoy the wallpaper.",
+    "why": "The detail is unreal and the nostalgia is genuinely pleasant. It also makes an excellent background for looking busy.",
+    "tips": ["Open Minesweeper first", "Try resizing a window - the bevels are right"],
+    "faq": [
+      ["Does it run real Windows?", "No, it is a recreation in the browser."],
+      ["Can I save files?", "There is a virtual drive in some builds."]
+    ],
+    "added": "2026-09-02"
+  },
+  {
+    "slug": "library-of-babel",
+    "title": "Library of Babel",
+    "url": "https://libraryofbabel.info/",
+    "rarity": "rare",
+    "time": 300,
+    "moods": ["brain", "sleep"],
+    "tags": ["literature", "infinite", "concept"],
+    "flags": { "sound": false, "friend": true, "mobile": true },
+    "blurb": "Every possible page of text already exists here. Search for your own name and find a page you will never read.",
+    "what": "A working implementation of Borges' infinite library: every combination of letters, so every sentence ever written (and every wrong one) is on a page somewhere.",
+    "how": "Search a phrase to jump to the page where it appears, or browse randomly. Each page has a permanent address you can share.",
+    "why": "It is a genuine idea you can play with, not just a joke, and finding your own sentence buried in a random volume is a strange feeling worth having once.",
+    "tips": ["Search a sentence you wrote", "Then search the same sentence with one typo"],
+    "faq": [
+      ["Does it store every page?", "No, it generates them deterministically from the address."],
+      ["Is my search stored?", "It is a lookup, not an upload."]
+    ],
+    "added": "2026-11-11"
+  }
+]

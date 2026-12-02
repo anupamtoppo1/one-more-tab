@@ -1,0 +1,12 @@
+node_modules/
+dist/
+one-more-tab.zip
+data/.cache/
+
+# Freebuff project marker (local tooling, not part of the site)
+.freebuff/
+
+# Unrelated personal media that happens to live in this folder
+*.m4a
+*.mp4
+IMG_*.jpg
