@@ -484,6 +484,105 @@ kbd {
   font-variant-numeric: tabular-nums;
 }
 
+/* ---------- home layout: loop + games rail ---------- */
+
+.home {
+  display: grid;
+  gap: 30px;
+  align-items: start;
+}
+
+@media (min-width: 1000px) {
+  .home {
+    grid-template-columns: minmax(0, 1fr) 340px;
+  }
+  .home__aside {
+    position: sticky;
+    top: 104px;
+  }
+  /* the main column is narrower here, so the display type steps down */
+  .home .display {
+    font-size: clamp(32px, 4.2vw, 54px);
+  }
+  .home .lede {
+    max-width: 52ch;
+  }
+}
+
+.home__wide {
+  grid-column: 1 / -1;
+}
+
+.games {
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: var(--shadow-sm);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.games__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.games__head h2 {
+  font-size: 20px;
+}
+
+.games__list {
+  max-height: 46vh;
+  overflow: auto;
+  margin: 0 -6px;
+  padding: 0 6px;
+  overscroll-behavior: contain;
+}
+
+@media (min-width: 1000px) {
+  .games__list {
+    max-height: calc(100vh - 380px);
+  }
+}
+
+.game-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 2px;
+  text-decoration: none;
+  border-bottom: 1px dashed #ded7c6;
+  font-size: 14px;
+  line-height: 1.25;
+}
+
+.game-row:last-child {
+  border-bottom: none;
+}
+
+.game-row b {
+  font-weight: 700;
+}
+
+.game-row:hover,
+.game-row:focus-visible {
+  background: #f8f5ec;
+}
+
+.game-row span {
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
 /* ---------- stamps ---------- */
 
 .stamps {

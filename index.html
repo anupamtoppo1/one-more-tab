@@ -6,7 +6,7 @@
     <title>One More Tab — how long have you got?</title>
     <meta
       name="description"
-      content="One card at a time: fifty hand-picked web toys, games and rabbit holes, each tagged with how long it really costs. No sign-up, nothing tracked."
+      content="One card at a time: a hand-picked loop of things worth five minutes, plus every game in the catalogue on the same page. No sign-up, nothing tracked."
     />
     <meta name="theme-color" content="#f4f1e8" />
     <meta property="og:type" content="website" />
@@ -28,7 +28,7 @@
         <div class="counters">
           <span class="chip chip--lime">Tabs today <b id="count-tabs">0</b></span>
           <span class="chip"><b id="count-streak">0</b>&nbsp;day streak</span>
-          <span class="chip chip--ghost">Shelf <b id="count-shelf">0</b>/<span id="count-total">50</span></span>
+          <span class="chip chip--ghost">Shelf <b id="count-shelf">0</b>/<span id="count-total">0</span></span>
           <button class="chip" type="button" id="sound-toggle" aria-pressed="false">Sound off</button>
         </div>
       </div>
@@ -42,41 +42,63 @@
       </nav>
     </header>
 
-    <main class="wrap">
-      <p class="eyebrow">One card at a time · no sign-up · nothing leaves this browser</p>
-      <h1 class="display">How long have you got?</h1>
-      <p class="lede">
-        Pick a time budget. You get one thing worth doing, then you decide whether it deserves one more
-        tab. Every find you open gets stamped on your shelf.
-      </p>
+    <main class="wrap home">
+      <div class="home__main">
+        <p class="eyebrow">One card at a time · no sign-up · nothing leaves this browser</p>
+        <h1 class="display">How long have you got?</h1>
+        <p class="lede">
+          Pick a time budget. You get one thing worth doing, then you decide whether it deserves one more
+          tab. Every find you open gets stamped on your shelf.
+        </p>
 
-      <section class="budget" aria-label="How much time you have">
-        <div class="budget__row" id="budget" role="group" aria-label="Time budget"></div>
-      </section>
+        <section class="budget" aria-label="How much time you have">
+          <div class="budget__row" id="budget" role="group" aria-label="Time budget"></div>
+        </section>
 
-      <div class="stage" id="stage" aria-live="polite"></div>
+        <div class="stage" id="stage" aria-live="polite"></div>
 
-      <div class="depth">
-        <span class="mono" id="depth-label">0 tabs deep</span>
-        <span class="hint">Space = next card · Enter = open it</span>
-      </div>
-
-      <div class="brake" id="brake" hidden>
-        <strong>That's 5 minutes.</strong>
-        <span>One more?</span>
-        <button class="btn btn--primary" type="button" id="brake-more">One more</button>
-        <a class="btn btn--link" href="./shelf.html">Done — show my shelf</a>
-      </div>
-
-      <section class="stamps" aria-labelledby="stamps-title">
-        <div class="stamps__head">
-          <h2 id="stamps-title" style="font-size: 20px">Opened today</h2>
-          <span class="mono" id="stamps-count">0 finds</span>
+        <div class="depth">
+          <span class="mono" id="depth-label">0 tabs deep</span>
+          <span class="hint">Space = next card · Enter = open it</span>
         </div>
-        <div class="stamp-row" id="stamps"></div>
-      </section>
 
-      <section class="section">
+        <div class="brake" id="brake" hidden>
+          <strong>That's 5 minutes.</strong>
+          <span>One more?</span>
+          <button class="btn btn--primary" type="button" id="brake-more">One more</button>
+          <a class="btn btn--link" href="./shelf.html">Done — show my shelf</a>
+        </div>
+
+        <section class="stamps" aria-labelledby="stamps-title">
+          <div class="stamps__head">
+            <h2 id="stamps-title" style="font-size: 20px">Opened today</h2>
+            <span class="mono" id="stamps-count">0 finds</span>
+          </div>
+          <div class="stamp-row" id="stamps"></div>
+        </section>
+      </div>
+
+      <aside class="home__aside" aria-labelledby="games-title">
+        <div class="games">
+          <div class="games__head">
+            <h2 id="games-title">Every game</h2>
+            <span class="mono" id="games-count">…</span>
+          </div>
+          <p class="hint">Straight to any game in the catalogue — no card, no waiting.</p>
+          <input
+            class="search"
+            id="games-search"
+            type="search"
+            placeholder="Filter games…"
+            autocomplete="off"
+            aria-label="Filter games"
+          />
+          <div class="games__list" id="games-list"></div>
+          <a class="btn btn--link" href="./browse.html">Filter games in Browse →</a>
+        </div>
+      </aside>
+
+      <section class="section home__wide">
         <h2>What this is</h2>
         <p class="lede">
           A curated directory of the internet's better time-wasters — toys, games, tools and rabbit
@@ -87,7 +109,6 @@
         <div class="filters">
           <a class="pill" href="./browse.html">Browse everything <span>filters and search</span></a>
           <a class="pill" href="./categories.html">All categories <span>98 shelves</span></a>
-          <a class="pill" href="./today.html">Today's find <span>same for everyone</span></a>
           <a class="pill" href="./shelf.html">My shelf <span>what you've collected</span></a>
         </div>
       </section>
@@ -98,8 +119,7 @@
         <span>© 2026 One More Tab</span>
         <a href="./about.html">How it works</a>
         <a href="./report.html">Report a dead link</a>
-        <a href="./categories.html">Categories</a>
-        <a href="./browse.html">Browse</a>
+        <a href="./categories.html">All categories</a>
         <span>Static site · nothing tracked</span>
       </div>
     </footer>

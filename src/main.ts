@@ -20,6 +20,13 @@ const detailHref = (t: Thing): string => `./f/${t.slug}.html`;
 const categoryHref = (slug: string): string => `./c/${slug}.html`;
 const catLabel = (slug: string): string => categories.find((c) => c.slug === slug)?.label ?? slug;
 
+/**
+ * What counts as a game for the home rail: the arcade entries, every category
+ * whose slug ends in -games, and the arcade portals.
+ */
+const isGame = (t: Thing): boolean =>
+  t.kind === 'game' || /-games$/.test(t.category) || t.category === 'arcade-portals';
+
 function byslug(slug: string): Thing | undefined {
   return things.find((t) => t.slug === slug);
 }
@@ -330,6 +337,37 @@ function initBrowse(): void {
   render();
 }
 
+/* ---------------- every game (home rail) ---------------- */
+
+function initGames(): void {
+  const list = document.querySelector<HTMLElement>('#games-list');
+  const count = document.querySelector<HTMLElement>('#games-count');
+  const search = document.querySelector<HTMLInputElement>('#games-search');
+  if (!list) return;
+
+  const games = things.filter(isGame).sort((a, b) => a.title.localeCompare(b.title));
+
+  const render = (query = ''): void => {
+    const needle = query.trim().toLowerCase();
+    const matches = needle
+      ? games.filter((t) => `${t.title} ${t.host} ${catLabel(t.category)}`.toLowerCase().includes(needle))
+      : games;
+    list.textContent = '';
+    matches.forEach((t) => {
+      const row = el('a', 'game-row');
+      row.href = detailHref(t);
+      row.append(el('b', '', t.title));
+      row.append(el('span', '', t.host));
+      list.append(row);
+    });
+    if (count) count.textContent = `${matches.length} game${matches.length === 1 ? '' : 's'}`;
+    if (matches.length === 0) list.append(el('p', 'hint', 'No game matches that.'));
+  };
+
+  search?.addEventListener('input', () => render(search.value));
+  render();
+}
+
 /* ---------------- categories ---------------- */
 
 function initCategories(): void {
@@ -501,7 +539,10 @@ async function boot(): Promise<void> {
 
   paintHeader();
 
-  if (page === 'loop') initLoop();
+  if (page === 'loop') {
+    initLoop();
+    initGames();
+  }
   if (page === 'browse') initBrowse();
   if (page === 'categories') initCategories();
   if (page === 'today') initToday();
